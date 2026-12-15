@@ -19,7 +19,7 @@ Make sure you have installed:
 
 ## Step 1: Firebase Project Setup
 
-1. Go to the [Firebase Console](https://console.firebase.google.com/) and click **Add project**.
+1. Go to the [Firebase Console](https://sinanv-dev.github.io) and click **Add project**.
 2. Give your project a name (e.g. `sams-portal`).
 3. Enable **Google Analytics** (optional, recommended for tracking page performance).
 4. Inside your Firebase project dashboard, set up the following services:
